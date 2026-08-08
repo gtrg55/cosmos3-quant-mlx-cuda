@@ -1,0 +1,10 @@
+# Install a CUDA-compatible PyTorch build separately for the target machine.
+accelerate==1.14.0
+numpy==2.5.1
+safetensors==0.8.0
+transformers==5.14.1
+sentencepiece==0.2.2
+protobuf==7.35.1
+pillow==12.3.0
+sdnq==0.2.4
+diffusers @ git+https://github.com/huggingface/diffusers.git@09514d4892ebc6d48ef24a868d9513963bc7e0ff

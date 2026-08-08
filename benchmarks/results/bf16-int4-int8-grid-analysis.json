@@ -1,0 +1,82 @@
+{
+  "format": "cosmos3-grid-artifact-analysis-v1",
+  "reference_label": "BF16",
+  "period": 32,
+  "images": {
+    "BF16": {
+      "path": "publish_bundle/03_reddit/assets/BF16.png",
+      "sha256": "f1d1c1ff1cd64c2ddd35d88c0c8b4bd4f4874043d97d5e1f7848d856271fb6ad",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.044995926320552826,
+      "phase_range": 0.28662019968032837,
+      "phase_min": -0.13907180726528168,
+      "phase_max": 0.1475483924150467,
+      "fft_zscores": {
+        "horizontal": 2.4623312055387205,
+        "vertical": 3.7634759293470665,
+        "diagonal_down": 2.202385956028879,
+        "diagonal_up": -0.34793476298326537
+      },
+      "fft_axis_mean_z": 3.1129035674428938,
+      "fft_all_mean_z": 2.0200645819828504,
+      "reference_metrics": {
+        "rgb_mse": 0.0,
+        "rgb_rmse": 0.0,
+        "rgb_psnr_db": null,
+        "rgb_mean_absolute_error": 0.0
+      }
+    },
+    "INT4": {
+      "path": "publish_bundle/03_reddit/assets/INT4.png",
+      "sha256": "23980b0c076f30915c71ec515de8d1e0d3b18138a6b797d9edb683703278c121",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.07548806071281433,
+      "phase_range": 0.5247563123703003,
+      "phase_min": -0.27807992696762085,
+      "phase_max": 0.24667635560035706,
+      "fft_zscores": {
+        "horizontal": 3.623789803781489,
+        "vertical": 4.675362452393381,
+        "diagonal_down": 4.284746284743583,
+        "diagonal_up": 4.2424445933192025
+      },
+      "fft_axis_mean_z": 4.1495761280874355,
+      "fft_all_mean_z": 4.206585783559413,
+      "reference_metrics": {
+        "rgb_mse": 0.029061227213768654,
+        "rgb_rmse": 0.1704735381628734,
+        "rgb_psnr_db": 15.366860500202971,
+        "rgb_mean_absolute_error": 0.09765201882417
+      }
+    },
+    "INT8": {
+      "path": "publish_bundle/03_reddit/assets/INT8.png",
+      "sha256": "22e3724df99afa953699f46c6529c042b4d37e505d39fef99da6c03c1f59b8b9",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.04463440552353859,
+      "phase_range": 0.28280627727508545,
+      "phase_min": -0.13759765028953552,
+      "phase_max": 0.14520862698554993,
+      "fft_zscores": {
+        "horizontal": 2.7723118752085996,
+        "vertical": 3.834288249641567,
+        "diagonal_down": 1.5097382400742811,
+        "diagonal_up": 2.177282327071216
+      },
+      "fft_axis_mean_z": 3.303300062425083,
+      "fft_all_mean_z": 2.573405172998916,
+      "reference_metrics": {
+        "rgb_mse": 0.0013276780532526032,
+        "rgb_rmse": 0.03643731676801412,
+        "rgb_psnr_db": 28.76907223647843,
+        "rgb_mean_absolute_error": 0.012507342830946122
+      }
+    }
+  }
+}

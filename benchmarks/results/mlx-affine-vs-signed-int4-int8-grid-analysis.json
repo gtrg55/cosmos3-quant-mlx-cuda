@@ -1,0 +1,107 @@
+{
+  "format": "cosmos3-grid-artifact-analysis-v1",
+  "reference_label": "W8",
+  "period": 32,
+  "images": {
+    "W4": {
+      "path": "benchmarks/results/mac-grid-fix-priority/uniform-w4-g64-bf16io.png",
+      "sha256": "344357a6322a9c2dc67c873f5bb86cf55514a11392640422d57524b2e940b3e6",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.09691723436117172,
+      "phase_range": 0.5680133104324341,
+      "phase_min": -0.2824517786502838,
+      "phase_max": 0.2855615019798279,
+      "fft_zscores": {
+        "horizontal": 4.109056106326098,
+        "vertical": 4.036236722989317,
+        "diagonal_down": 2.685710960407608,
+        "diagonal_up": 3.8932064963473993
+      },
+      "fft_axis_mean_z": 4.072646414657708,
+      "fft_all_mean_z": 3.6810525715176055,
+      "reference_metrics": {
+        "rgb_mse": 0.02878829199405276,
+        "rgb_rmse": 0.16967112893492742,
+        "rgb_psnr_db": 15.40784100997649,
+        "rgb_mean_absolute_error": 0.10448240801893223
+      }
+    },
+    "INT4": {
+      "path": "benchmarks/results/mac-grid-fix-priority/sdnq-int4-g64-bf16io-mlx.png",
+      "sha256": "23980b0c076f30915c71ec515de8d1e0d3b18138a6b797d9edb683703278c121",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.07548806071281433,
+      "phase_range": 0.5247563123703003,
+      "phase_min": -0.27807992696762085,
+      "phase_max": 0.24667635560035706,
+      "fft_zscores": {
+        "horizontal": 3.623789803781489,
+        "vertical": 4.675362452393381,
+        "diagonal_down": 4.284746284743583,
+        "diagonal_up": 4.2424445933192025
+      },
+      "fft_axis_mean_z": 4.1495761280874355,
+      "fft_all_mean_z": 4.206585783559413,
+      "reference_metrics": {
+        "rgb_mse": 0.02947143198653993,
+        "rgb_rmse": 0.17167245552662178,
+        "rgb_psnr_db": 15.305987617156205,
+        "rgb_mean_absolute_error": 0.09851990115310594
+      }
+    },
+    "W8": {
+      "path": "benchmarks/results/mac-grid-fix-priority/uniform-w8-g64-bf16io.png",
+      "sha256": "3918a57601ec72907ef5b6f685d23c167621d42f422a6edc2a2eebc045dc8377",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.045248065143823624,
+      "phase_range": 0.2894671559333801,
+      "phase_min": -0.12995606660842896,
+      "phase_max": 0.15951108932495117,
+      "fft_zscores": {
+        "horizontal": 2.232908490836461,
+        "vertical": 3.752522559567458,
+        "diagonal_down": 2.226352827040553,
+        "diagonal_up": 1.1895962623956637
+      },
+      "fft_axis_mean_z": 2.9927155252019597,
+      "fft_all_mean_z": 2.350345034960034,
+      "reference_metrics": {
+        "rgb_mse": 0.0,
+        "rgb_rmse": 0.0,
+        "rgb_psnr_db": null,
+        "rgb_mean_absolute_error": 0.0
+      }
+    },
+    "INT8": {
+      "path": "benchmarks/results/mac-grid-fix-priority/sdnq-int8-g64-bf16io-mlx.png",
+      "sha256": "22e3724df99afa953699f46c6529c042b4d37e505d39fef99da6c03c1f59b8b9",
+      "width": 1024,
+      "height": 1024,
+      "period": 32,
+      "phase_std": 0.04463440552353859,
+      "phase_range": 0.28280627727508545,
+      "phase_min": -0.13759765028953552,
+      "phase_max": 0.14520862698554993,
+      "fft_zscores": {
+        "horizontal": 2.7723118752085996,
+        "vertical": 3.834288249641567,
+        "diagonal_down": 1.5097382400742811,
+        "diagonal_up": 2.177282327071216
+      },
+      "fft_axis_mean_z": 3.303300062425083,
+      "fft_all_mean_z": 2.573405172998916,
+      "reference_metrics": {
+        "rgb_mse": 0.0025938830716314425,
+        "rgb_rmse": 0.05093017839779714,
+        "rgb_psnr_db": 25.860496051562556,
+        "rgb_mean_absolute_error": 0.01838695950624854
+      }
+    }
+  }
+}

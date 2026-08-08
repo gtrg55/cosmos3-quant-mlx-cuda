@@ -1,0 +1,41 @@
+{
+  "subjects": [
+    {
+      "description": "Game project brief: A cohesive asset collection for a premium stylized-realistic winter hunting game set in a remote northern taiga. Late winter, deep clean snow, cold blue ambient light, low warm sunrise from camera-left, subtle wind, grounded natural materials, believable scale, and a restrained palette of snow white, ice blue, charcoal stone, dark spruce green, and warm amber highlights. Every image must show one isolated game-ready environmental asset centered on a simple seamless pale gray-blue studio background, with generous empty margin around it. Consistent three-quarter side view at eye level, consistent lighting and rendering, no people, no animals, no weapons, no buildings, no typography, no logos, no borders, and no split panels.\n\nImage assignment: One isolated tall mature Norway spruce, narrow conical silhouette, dark green layered branches heavily carrying fresh snow, visible lower trunk and a small snow mound at the base.\nShared art direction: Premium stylized-realistic 2D game environmental asset, hand-painted PBR concept rendering, crisp silhouette, physically believable snow and stone, consistent northern-taiga palette and warm-left cool-right lighting. Keep character identity, era, materials, palette, weather, and worldbuilding consistent with every other image in this batch. Create one original edge-to-edge production visual. It is not a poster, cover, menu, interface, infographic, or presentation board. Do not render typography, letters, numbers, logos, captions, watermarks, borders, split panels, inset images, HUD elements, or contact-sheet layout.",
+      "relationship": "Primary visual focus"
+    }
+  ],
+  "subject_details": {
+    "production_goal": "Game concept batch: spruce_tall"
+  },
+  "background_setting": "A setting appropriate to the described game scene, with clear readable silhouettes.",
+  "lighting": {
+    "conditions": "Cinematic game-key-art lighting",
+    "direction": "Motivated directional key light with controlled fill",
+    "shadows": "Readable form-defining shadows",
+    "illumination_effect": "Separates the focal subject from the environment"
+  },
+  "aesthetics": {
+    "composition": "Strong production-ready composition with one clear focal hierarchy",
+    "color_scheme": "A controlled cohesive palette shared across the asset batch",
+    "mood_atmosphere": "Immersive, dramatic, and readable",
+    "patterns": "Natural material detail without visual noise"
+  },
+  "cinematography": {
+    "framing": "Purposeful game concept-art framing",
+    "camera_angle": "Natural cinematic perspective",
+    "depth_of_field": "Controlled depth of field",
+    "focus": "Sharp focus on the primary subject",
+    "lens_focal_length": "35mm"
+  },
+  "style_medium": "Digital illustration",
+  "artistic_style": "Premium stylized-realistic 2D game environmental asset, hand-painted PBR concept rendering, crisp silhouette, physically believable snow and stone, consistent northern-taiga palette and warm-left cool-right lighting",
+  "context": "Game concept batch: spruce_tall",
+  "text_and_signage_elements": [],
+  "comprehensive_t2i_caption": "Game project brief: A cohesive asset collection for a premium stylized-realistic winter hunting game set in a remote northern taiga. Late winter, deep clean snow, cold blue ambient light, low warm sunrise from camera-left, subtle wind, grounded natural materials, believable scale, and a restrained palette of snow white, ice blue, charcoal stone, dark spruce green, and warm amber highlights. Every image must show one isolated game-ready environmental asset centered on a simple seamless pale gray-blue studio background, with generous empty margin around it. Consistent three-quarter side view at eye level, consistent lighting and rendering, no people, no animals, no weapons, no buildings, no typography, no logos, no borders, and no split panels.\n\nImage assignment: One isolated tall mature Norway spruce, narrow conical silhouette, dark green layered branches heavily carrying fresh snow, visible lower trunk and a small snow mound at the base.\nShared art direction: Premium stylized-realistic 2D game environmental asset, hand-painted PBR concept rendering, crisp silhouette, physically believable snow and stone, consistent northern-taiga palette and warm-left cool-right lighting. Keep character identity, era, materials, palette, weather, and worldbuilding consistent with every other image in this batch. Create one original edge-to-edge production visual. It is not a poster, cover, menu, interface, infographic, or presentation board. Do not render typography, letters, numbers, logos, captions, watermarks, borders, split panels, inset images, HUD elements, or contact-sheet layout.",
+  "resolution": {
+    "H": 1024,
+    "W": 1024
+  },
+  "aspect_ratio": "1,1"
+}

@@ -1,0 +1,196 @@
+{
+  "format": "cosmos3-sdnq-int8-verification-v1",
+  "source": "models/Cosmos3-Super-Text2Image-4Step/transformer",
+  "checkpoint": "checkpoints/Cosmos3-Super-Text2Image-4Step-SDNQ-INT8-G64-BF16IO/transformer",
+  "selection_report": "benchmarks/results/mac-grid-fix-priority/w8-common-selection-verification.json",
+  "weights_dtype": "int8",
+  "group_size": 64,
+  "selected_tensors": [
+    "layers.0.mlp.down_proj.weight",
+    "layers.10.self_attn.to_out.weight",
+    "layers.13.self_attn.add_v_proj.weight",
+    "layers.16.mlp_moe_gen.up_proj.weight",
+    "layers.19.mlp.up_proj.weight",
+    "layers.20.self_attn.to_v.weight",
+    "layers.23.self_attn.to_add_out.weight",
+    "layers.26.self_attn.add_k_proj.weight",
+    "layers.29.mlp_moe_gen.down_proj.weight",
+    "layers.31.mlp.down_proj.weight",
+    "layers.33.self_attn.to_out.weight",
+    "layers.36.self_attn.add_v_proj.weight",
+    "layers.39.mlp_moe_gen.up_proj.weight",
+    "layers.41.mlp.up_proj.weight",
+    "layers.43.self_attn.to_v.weight",
+    "layers.46.self_attn.to_k.weight",
+    "layers.49.self_attn.add_q_proj.weight",
+    "layers.51.mlp_moe_gen.gate_proj.weight",
+    "layers.54.mlp.down_proj.weight",
+    "layers.56.self_attn.to_out.weight",
+    "layers.59.self_attn.add_v_proj.weight",
+    "layers.61.mlp_moe_gen.up_proj.weight",
+    "layers.7.mlp.up_proj.weight",
+    "layers.9.self_attn.to_v.weight",
+    "proj_in.weight",
+    "proj_out.weight"
+  ],
+  "packing_exact": true,
+  "global_relative_mse": 3.8788798613407266e-05,
+  "core_global_relative_mse": 3.8788798613407266e-05,
+  "elapsed_seconds": 2.4776670410001316,
+  "tensors": [
+    {
+      "name": "layers.0.mlp.down_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 4.137296453991857e-05
+    },
+    {
+      "name": "layers.10.self_attn.to_out.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.550073523138151e-05
+    },
+    {
+      "name": "layers.13.self_attn.add_v_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 6.126165909311447e-05
+    },
+    {
+      "name": "layers.16.mlp_moe_gen.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 5.150241390340871e-05
+    },
+    {
+      "name": "layers.19.mlp.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.6130995357940006e-05
+    },
+    {
+      "name": "layers.20.self_attn.to_v.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.731611253132676e-05
+    },
+    {
+      "name": "layers.23.self_attn.to_add_out.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.4582748715957426e-05
+    },
+    {
+      "name": "layers.26.self_attn.add_k_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 4.003427992115351e-05
+    },
+    {
+      "name": "layers.29.mlp_moe_gen.down_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.823720056398718e-05
+    },
+    {
+      "name": "layers.31.mlp.down_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.7567574480100976e-05
+    },
+    {
+      "name": "layers.33.self_attn.to_out.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.549189601147462e-05
+    },
+    {
+      "name": "layers.36.self_attn.add_v_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.770933684528822e-05
+    },
+    {
+      "name": "layers.39.mlp_moe_gen.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.84747254049213e-05
+    },
+    {
+      "name": "layers.41.mlp.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.7791982573130374e-05
+    },
+    {
+      "name": "layers.43.self_attn.to_v.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.935090356148701e-05
+    },
+    {
+      "name": "layers.46.self_attn.to_k.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 4.075648970728934e-05
+    },
+    {
+      "name": "layers.49.self_attn.add_q_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 4.0976243349428724e-05
+    },
+    {
+      "name": "layers.51.mlp_moe_gen.gate_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 4.32475790259716e-05
+    },
+    {
+      "name": "layers.54.mlp.down_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.6751653390400224e-05
+    },
+    {
+      "name": "layers.56.self_attn.to_out.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.558971994482112e-05
+    },
+    {
+      "name": "layers.59.self_attn.add_v_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.7726695875040836e-05
+    },
+    {
+      "name": "layers.61.mlp_moe_gen.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.915807374858549e-05
+    },
+    {
+      "name": "layers.7.mlp.up_proj.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.673001616531715e-05
+    },
+    {
+      "name": "layers.9.self_attn.to_v.weight",
+      "quantized": true,
+      "packing_exact": true,
+      "relative_mse": 3.710549181245947e-05
+    },
+    {
+      "name": "proj_in.weight",
+      "quantized": false,
+      "exact": true
+    },
+    {
+      "name": "proj_out.weight",
+      "quantized": false,
+      "exact": true
+    }
+  ]
+}

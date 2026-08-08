@@ -1,0 +1,9 @@
+This project contains independently developed conversion, verification and
+runtime code for quantized derivatives of NVIDIA Cosmos3 Super Text-to-Image.
+
+Base model:
+  NVIDIA Cosmos3 Super Text-to-Image 4-Step
+  https://huggingface.co/nvidia/Cosmos3-Super-Text2Image-4Step
+
+The base model materials are distributed under OpenMDW-1.1. This project is
+not an official NVIDIA release and is not endorsed by NVIDIA.

@@ -1,0 +1,12 @@
+{
+  "file": "cpu-seed1143-1024x1024-bf16.safetensors",
+  "tensor_key": "latents",
+  "shape": [1, 48, 1, 64, 64],
+  "dtype": "bfloat16",
+  "seed": 1143,
+  "generator_device": "cpu",
+  "height": 1024,
+  "width": 1024,
+  "vae_scale_factor_spatial": 16,
+  "sha256": "6504206b2452a23680cac73d5763e3796260f7582f40ff59e6613cdb33f0aca6"
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Cosmos3 Super Text-to-Image INT4/INT8 for CUDA and Apple MLX"
+message: "If this quantization/runtime package is useful, cite the repository URL and the original NVIDIA Cosmos3 model."
+type: software
+authors:
+  - given-names: "Nikita"
+    family-names: "Cheporev"
+repository-code: "https://github.com/gtrg55/cosmos3-quant-mlx-cuda"
+license: "LicenseRef-OpenMDW-1.1"

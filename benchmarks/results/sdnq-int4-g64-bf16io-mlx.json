@@ -1,0 +1,21 @@
+{
+  "runtime": "mlx-transformer+mps-vae",
+  "pipeline": "distilled",
+  "num_inference_steps": 4,
+  "guidance_scale": 1.0,
+  "transformer_forward_calls": 4,
+  "transformer_seconds": 67.0187614589995,
+  "mean_transformer_forward_seconds": 16.754690364749877,
+  "load_seconds": 5.869689791000383,
+  "generation_seconds": 75.42700804200012,
+  "mlx_peak_memory_gib": 38.970495680347085,
+  "seed": 1143,
+  "prompt": "prompts/winter-spruce-tall-1024.json",
+  "prompt_sha256": "3271fe4b38b1882cde4d3c87a4d4ae260c568cf4ab2d35c5d0f32bb12b1ba936",
+  "latents": "benchmarks/latents/cpu-seed1143-1024x1024-bf16.safetensors",
+  "latents_sha256": "6504206b2452a23680cac73d5763e3796260f7582f40ff59e6613cdb33f0aca6",
+  "height": 1024,
+  "width": 1024,
+  "output": "benchmarks/results/mac-grid-fix-priority/sdnq-int4-g64-bf16io-mlx.png",
+  "output_sha256": "23980b0c076f30915c71ec515de8d1e0d3b18138a6b797d9edb683703278c121"
+}
